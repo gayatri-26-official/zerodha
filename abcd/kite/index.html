@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kite Zerodha - Ultimate Dashboard & Screener</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #fbfbfb; color: #444; font-size: 13px; }
+        .kite-header { background: #fff; border-bottom: 1px solid #eee; padding: 10px 20px; }
+        .logo { color: #ff5722; font-weight: 700; font-size: 16px; text-decoration: none; }
+        .nav-links a { color: #666; text-decoration: none; margin-right: 15px; font-weight: 500; cursor: pointer; padding-bottom: 8px; }
+        .nav-links a.active { color: #ff5722; border-bottom: 2px solid #ff5722; }
+        .notice-banner { background-color: #fffdf0; border: 1px solid #fbecb2; color: #666; border-radius: 4px; padding: 10px 15px; font-size: 12px; }
+        .notice-banner a { color: #387ed1; text-decoration: none; }
+        
+        /* Metric Styles */
+        .metric-box { background: #fff; border: 1px solid #eee; border-radius: 4px; padding: 20px; margin-bottom: 20px; }
+        .metric-title { color: #9b9b9b; font-size: 12px; margin-bottom: 15px; }
+        .metric-value { font-size: 28px; font-weight: 400; color: #444; }
+        .card-panel { background: #fff; border: 1px solid #eee; border-radius: 4px; padding: 15px; min-height: 380px; margin-bottom: 20px; }
+        .panel-header { font-weight: 600; font-size: 14px; margin-bottom: 15px; display: flex; justify-content: space-between; align-items: center; }
+        .stock-row { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #f9f9f9; cursor: pointer; position: relative; }
+        .stock-row:hover { background-color: #fbfbfb; }
+        .text-gainer { color: #4caf50; }
+        .text-loser { color: #df514c; }
+        .text-muted-custom { color: #9b9b9b; font-size: 11px; }
+
+        /* Context Menu Styles */
+        .action-popup { display: none; position: absolute; background: white; border: 1px solid #ccc; box-shadow: 0 2px 10px rgba(0,0,0,0.15); z-index: 1000; width: 160px; border-radius: 4px; }
+        .action-popup ul { list-style: none; padding: 0; margin: 0; }
+        .action-popup ul li { padding: 8px 12px; font-size: 12px; border-bottom: 1px solid #eee; cursor: pointer; }
+        .action-popup ul li:hover { background-color: #f5f5f5; }
+
+        /* Screener Styles */
+        .screener-table th { font-weight: 500; color: #9b9b9b; font-size: 11px; border-bottom: 1px solid #eee; padding: 10px 8px; }
+        .screener-table td { padding: 12px 8px; border-bottom: 1px solid #f5f5f5; vertical-align: middle; }
+        .clickable-company { color: #444; font-weight: 500; text-decoration: none; cursor: pointer; }
+        .clickable-company:hover { color: #387ed1; }
+
+        /* Market Depth Styles */
+        .depth-table th { font-size: 10px; color: #9b9b9b; font-weight: normal; text-transform: uppercase; }
+        .depth-blue { color: #007bff; }
+        .depth-red { color: #dc3545; }
+        .depth-bar-blue { background-color: #e6f0fa; height: 4px; border-radius: 2px; }
+        .depth-bar-red { background-color: #fdeaea; height: 4px; border-radius: 2px; }
+
+        #chartContainerFrame { height: 540px; width: 100%; }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navbar -->
+    <header class="kite-header d-flex justify-content-between align-items-center sticky-top shadow-sm">
+        <div class="d-flex align-items-center">
+            <a href="#" class="logo me-4"><img src="https://kite.zerodha.com/static/images/kite-logo.svg" alt="Kite" width="22"></a>
+            <nav class="nav-links d-none d-md-flex">
+                <a id="nav-dashboard" class="active">Dashboard</a>
+                <a id="nav-screener">Screener</a>
+            </nav>
+        </div>
+        <div class="d-flex align-items-center text-muted">
+            <i class="fa-solid fa-cart-shopping me-3 fs-6"></i>
+            <i class="fa-regular fa-bell me-3 fs-6"></i>
+            <span class="bg-light rounded-circle px-2 py-1 text-dark font-monospace" style="font-size: 11px;">ANITA</span>
+        </div>
+    </header>
+
+    <div class="container-fluid px-3 px-md-5 mt-3">
+        <div class="notice-banner mb-4">
+            Some rectifications are required in your application form to complete the account opening. <a href="#">Complete Signup now.</a>
+        </div>
+
+        <!-- ==================== DASHBOARD VIEW ==================== -->
+        <div id="dashboard-view">
+            <h4 class="fw-normal mb-4">Hi, Anita</h4>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="metric-box">
+                        <div class="metric-title"><i class="fa-regular fa-circle-user me-1"></i> Equity</div>
+                        <div class="row align-items-center">
+                            <div class="col-6"><div class="metric-value">0</div><div class="metric-subtext">Margin available</div></div>
+                            <div class="col-6 border-start ps-3 text-muted-custom">
+                                <div>Margins used <span class="text-dark fw-medium float-end">0</span></div>
+                                <div class="mt-1">Opening balance <span class="text-dark fw-medium float-end">0</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="metric-box">
+                        <div class="metric-title"><i class="fa-regular fa-circle-user me-1"></i> Commodity</div>
+                        <div class="row align-items-center">
+                            <div class="col-6"><div class="metric-value">0</div><div class="metric-subtext">Margin available</div></div>
+                            <div class="col-6 border-start ps-3 text-muted-custom">
+                                <div>Margins used <span class="text-dark fw-medium float-end">0</span></div>
+                                <div class="mt-1">Opening balance <span class="text-dark fw-medium float-end">0</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card-panel">
+                        <div class="panel-header"><span>Top Gainers <span class="badge bg-light text-muted fw-normal">Nifty 50</span></span></div>
+                        <div id="gainers-list"></div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card-panel">
+                        <div class="panel-header"><span>Top Losers <span class="badge bg-light text-muted fw-normal">Nifty 50</span></span></div>
+                        <div id="losers-list"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== SCREENER VIEW ==================== -->
+        <div id="screener-view" style="display: none;">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h5 class="fw-normal m-0">Screener stocks <span class="badge bg-light text-muted fw-normal" style="font-size:10px;">Nifty 500</span></h5>
+                <div class="d-flex gap-2">
+                    <input type="text" id="screenerSearch" class="form-control form-control-sm" placeholder="Search..." style="width: 180px;">
+                    <button class="btn btn-sm btn-light border"><i class="fa-solid fa-filter fs-7 text-muted"></i> Filters</button>
+                </div>
+            </div>
+            
+            <div class="bg-white border rounded shadow-sm table-responsive">
+                <table class="table table-hover mb-0 screener-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th class="text-end">Last Price</th>
+                            <th class="text-end">Change %</th>
+                            <th class="text-end">Market Cap (Cr)</th>
+                            <th class="text-end">P/E Ratio</th>
+                            <th>Sector</th>
+                        </tr>
+                    </thead>
+                    <tbody id="screener-table-body">
+                        <!-- Loaded dynamically via JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- POPUP 1: CONTEXT DROPDOWN MENU FOR DASHBOARD ROWS -->
+    <div id="kiteActionMenu" class="action-popup">
+        <ul>
+            <li class="text-primary fw-bold"><i class="fa-solid fa-plus me-1"></i> Buy</li>
+            <li class="text-danger fw-bold"><i class="fa-solid fa-minus me-1"></i> Sell</li>
+            <li id="openChartBtn"><i class="fa-solid fa-chart-line me-1"></i> Chart</li>
+        </ul>
+    </div>
+
+    <!-- POPUP 2: CANDLESTICK CHART MODAL (TRADINGVIEW) -->
+    <div class="modal fade" id="chartModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header py-2 px-3 justify-content-between align-items-center">
+                    <h6 class="modal-title fw-semibold text-muted">TVChart - <span id="activeChartTitle">Stock</span></h6>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <div id="chartContainerFrame"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- POPUP 3: MARKET DEPTH / ORDER BOOK MODAL -->
+    <div class="modal fade" id="marketDepthModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" style="max-width: 440px;">
+            <div class="modal-content shadow border-0" style="border-radius: 4px;">
+                <div class="modal-body p-3">
+                    <div class="input-group input-group-sm mb-3 border rounded-1">
+                        <span class="input-group-text bg-white border-0 text-muted"><i class="fa-solid fa-search"></i></span>
+                        <input type="text" class="form-control border-0 bg-white" id="modalSearchDisplay" disabled>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h6 class="m-0 fw-semibold text-dark"><span id="depthModalCompName">RELIANCE</span> <small class="text-muted font-monospace fw-normal" style="font-size:10px;">NSE</small></h6>
+                        <span id="depthModalPrice" class="fw-bold fs-6 text-gainer">0.00</span>
+                    </div>
+
+                    <div class="row g-2 mb-3 font-monospace" style="font-size: 11px;">
+                        <div class="col-6 border-end pe-2">
+                            <table class="table table-sm table-borderless m-0 depth-table">
+                                <thead><tr><th>Bid</th><th class="text-end">Orders</th><th class="text-end">Qty.</th></tr></thead>
+                                <tbody>
+                                    <tr class="depth-blue"><td><span id="b-p1">0.00</span></td><td class="text-end text-muted">24</td><td class="text-end fw-medium">450</td></tr>
+                                    <tr class="depth-blue"><td>0.00</td><td class="text-end text-muted">12</td><td class="text-end fw-medium">180</td></tr>
+                                    <tr class="depth-blue"><td>0.00</td><td class="text-end text-muted">9</td><td class="text-end fw-medium">310</td></tr>
+                                    <tr class="depth-blue"><td>0.00</td><td class="text-end text-muted">34</td><td class="text-end fw-medium">920</td></tr>
+                                    <tr class="depth-blue"><td>0.00</td><td class="text-end text-muted">15</td><td class="text-end fw-medium">150</td></tr>
+                                    <tr class="border-top text-dark"><td class="pt-2 fw-semibold">Total</td><td></td><td class="text-end fw-bold pt-2 text-primary">2,010</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="col-6 ps-2">
+                            <table class="table table-sm table-borderless m-0 depth-table">
+                                <thead><tr><th>Offer</th><th class="text-end">Orders</th><th class="text-end">Qty.</th></tr></thead>
+                                <tbody>
+                                    <tr class="depth-red"><td><span id="o-p1">0.00</span></td><td class="text-end text-muted">18</td><td class="text-end fw-medium">620</td></tr>
+                                    <tr class="depth-red"><td>0.00</td><td class="text-end text-muted">41</td><td class="text-end fw-medium">1,105</td></tr>
+                                    <tr class="depth-red"><td>0.00</td><td class="text-end text-muted">8</td><td class="text-end fw-medium">95</td></tr>
+                                    <tr class="depth-red"><td>0.00</td><td class="text-end text-muted">14</td><td class="text-end fw-medium">430</td></tr>
+                                    <tr class="depth-red"><td>0.00</td><td class="text-end text-muted">22</td><td class="text-end fw-medium">880</td></tr>
+                                    <tr class="border-top text-dark"><td class="pt-2 fw-semibold">Total</td><td></td><td class="text-end fw-bold pt-2 text-danger">3,130</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="bg-light p-2 rounded text-muted mb-3" style="font-size: 11px;">
+                        <div class="row g-2">
+                            <div class="col-6">Open <span class="text-dark fw-medium float-end" id="ohlc-open">0.00</span></div>
+                            <div class="col-6">Prev. Close <span class="text-dark fw-medium float-end" id="ohlc-close">0.00</span></div>
+                            <div class="col-6">Low <span class="text-dark fw-medium float-end" id="ohlc-low">0.00</span></div>
+                            <div class="col-6">High <span class="text-dark fw-medium float-end" id="ohlc-high">0.00</span></div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex justify-content-end gap-1">
+                        <button class="btn btn-sm btn-success px-3" style="font-size:11px;">Buy</button>
+                        <button class="btn btn-sm btn-danger px-3" style="font-size:11px;">Sell</button>
+                        <button class="btn btn-sm btn-light border px-2" data-bs-dismiss="modal" style="font-size:11px;">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts dependencies -->
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- TradingView Core CDN -->
+    <script src="https://s3.tradingview.com/tv.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

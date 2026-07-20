@@ -1,0 +1,61 @@
+/* Color Palette & Global Resets */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+    color: #444444;
+    padding-top: 80px; /* Offset for fixed navbar */
+    overflow-x: hidden;
+}
+
+.text-dark-gray {
+    color: #424242;
+}
+
+.link-blue {
+    color: #387ed1;
+}
+.link-blue:hover {
+    color: #245899;
+    text-decoration: underline !important;
+}
+
+/* Button Customization */
+.signup-btn {
+    background-color: #387ed1;
+    border-color: #387ed1;
+    border-radius: 3px;
+    font-size: 1.2rem;
+}
+.signup-btn:hover {
+    background-color: #245899;
+    border-color: #245899;
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 60px 0;
+}
+.hero-img {
+    max-width: 70%;
+}
+
+@media (max-width: 768px) {
+    .hero-img {
+        max-width: 95%;
+    }
+}
+
+/* Typography Line Heights */
+.small-line-height {
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+/* Footer Styling */
+.small-text {
+    font-size: 0.75rem;
+    line-height: 1.8;
+}
+
+.footer-socials a:hover {
+    color: #387ed1 !important;
+}

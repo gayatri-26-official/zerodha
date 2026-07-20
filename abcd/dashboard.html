@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Success - Zerodha</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Custom Signup CSS -->
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+
+    <!-- FIXED TOP NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="https://zerodha.com/static/images/logo.svg" alt="Zerodha Logo" width="130">
+            </a>
+            <div class="ms-auto d-flex align-items-center gap-2">
+                <span class="badge bg-light text-primary rounded-circle p-2 fw-medium">AK</span>
+                <span class="text-muted small d-none d-sm-inline cursor-pointer">Anita <i class="fa-solid fa-chevron-down fs-8"></i></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SUCCESS DASHBOARD CONTENT -->
+    <section class="py-5 bg-white hero-signup-section">
+        <div class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-12 px-lg-4">
+                    
+                    <!-- Congratulations Card -->
+                    <div class="card p-4 border rounded-1 shadow-sm position-relative success-hero-card mb-5">
+                        <div class="row align-items-center">
+                            <div class="col-md-8">
+                                <h3 class="text-dark fw-medium mb-3">Congratulations!</h3>
+                                <p class="text-muted small mb-3 leading-relaxed">
+                                    Your <a href="#" class="text-link text-decoration-none fw-medium">esigned application</a> is being reviewed. This could take up to 24 hours. We will email once processed.
+                                </p>
+                                <p class="text-muted small mb-4 leading-relaxed">
+                                    Meanwhile, log in to Zerodha Kite, our flagship trading and investment platform, to start exploring our Universe.
+                                </p>
+                                
+                                <div class="user-id-box mb-4">
+                                    <span class="text-muted ultra-small d-block text-uppercase fw-semibold mb-1">Your User ID</span>
+                                    <!-- Updated element to accept dynamic JS injection -->
+                                    <h2 class="fw-mono text-dark m-0 d-inline-block tracking-normal align-middle" id="lbl-generated-userid">------</h2>
+                                    <i class="fa-regular fa-copy ms-2 text-link cursor-pointer fs-5 align-middle" id="copy-userid-btn" title="Copy User ID"></i>
+                                </div>
+
+                                <button class="btn btn-primary px-4 py-2 action-submit-btn rounded-1 fw-medium" id="btn-login-kite">Login to Kite</button>
+                            </div>
+                            <div class="col-md-4 text-center d-none d-md-block">
+                                <div class="position-relative d-inline-block">
+                                    <i class="fa-solid fa-circle-user text-primary display-1 opacity-80"></i>
+                                    <span class="position-absolute bottom-0 end-0 badge bg-warning rounded-circle p-2 border border-white border-2">
+                                        <i class="fa-solid fa-check text-white fs-7"></i>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Varsity Live Info Bar -->
+                    <div class="card p-4 border rounded-1 mb-5 bg-white live-promo-card cursor-pointer">
+                        <div class="row align-items-center">
+                            <div class="col-8">
+                                <span class="text-muted small text-uppercase fw-semibold d-block mb-1">New to stocks markets?</span>
+                                <h4 class="text-dark-gray fw-medium m-0">Varsity live</h4>
+                                <p class="text-muted small m-0 mt-2">Free, live, interactive financial education program. Join now!</p>
+                            </div>
+                            <div class="col-4 text-end">
+                                <i class="fa-solid fa-graduation-cap text-primary display-4 opacity-20"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Zerodha Universe Micro Grid -->
+                    <div class="universe-section mt-4">
+                        <h5 class="text-dark-gray fw-medium mb-4">Zerodha Universe</h5>
+                        <div class="row row-cols-1 row-cols-md-3 g-4 text-start">
+                            <div class="col">
+                                <div class="card p-3 border rounded-1 h-100 universe-app-card">
+                                    <h6 class="fw-bold text-dark mb-2">coin</h6>
+                                    <p class="text-muted text-ultra-small m-0">India's largest zero-commission direct mutual funds platform.</p>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card p-3 border rounded-1 h-100 universe-app-card">
+                                    <h6 class="fw-bold text-primary mb-2">console</h6>
+                                    <p class="text-muted text-ultra-small m-0">Dashboard of your Zerodha account with insights, reports, and visualizations.</p>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card p-3 border rounded-1 h-100 universe-app-card">
+                                    <h6 class="fw-medium text-dark-gray mb-2"><i class="fa-solid fa-shield-halved text-primary me-1 small"></i> VARSITY</h6>
+                                    <p class="text-muted text-ultra-small m-0">Free and open stock market and financial education.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCRIPTS CDNs -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            // Retrieve the unique random ID generated during the KYC verification phase
+            let allocatedId = sessionStorage.getItem('last_generated_userid') || "ZRD" + Math.floor(100000 + Math.random() * 900000);
+            
+            // Render it onto the viewport text node
+            $('#lbl-generated-userid').text(allocatedId);
+
+            // Copy User ID handler
+            $('#copy-userid-btn').on('click', function() {
+                let userIdText = $('#lbl-generated-userid').text();
+                navigator.clipboard.writeText(userIdText).then(function() {
+                    alert("User ID copied to clipboard: " + userIdText);
+                });
+            });
+
+            // Redirect smoothly to your trading workspace template upon login selection
+            // Open dashboard.html, locate the button link assignment logic inside your script tags and ensure it routes here:
+$('#btn-login-kite').on('click', function() {
+    window.location.href = "login.html"; // Opens up your brand new password protection desk screen!
+});
+        });
+    </script>
+</body>
+</html>

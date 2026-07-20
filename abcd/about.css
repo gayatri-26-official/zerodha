@@ -1,0 +1,71 @@
+/* Styling Configurations */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", sans-serif;
+    color: #444444;
+    padding-top: 80px; 
+}
+
+.text-dark-gray {
+    color: #424242;
+}
+
+.text-link {
+    color: #387ed1;
+}
+.text-link:hover {
+    color: #245899;
+    text-decoration: underline !important;
+}
+
+/* Header Text */
+.title-section {
+    padding: 90px 0;
+}
+.header-h2 {
+    font-size: 2.1rem !important;
+    font-weight: 400;
+}
+
+/* Grid Typography tweaks */
+.text-content-section p {
+    font-size: 1.05rem;
+    margin-bottom: 1.8rem;
+}
+.leading-relaxed {
+    line-height: 1.8;
+}
+
+/* Black & White Images matching screen profile styling */
+.filter-grayscale {
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+.filter-grayscale:hover {
+    filter: grayscale(0%);
+}
+
+.profile-img-lg {
+    width: 380px;
+    height: 380px;
+    object-fit: cover;
+}
+
+.profile-img-sm {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Icon Sizing inside links */
+.fs-8 {
+    font-size: 0.7rem;
+}
+
+/* Tiny text for regulatory details inside the footer */
+.footer-text {
+    font-size: 0.8rem;
+    line-height: 1.8;
+}
+.footer-text a:hover {
+    color: #387ed1 !important;
+}
