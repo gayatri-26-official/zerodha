@@ -1,0 +1,136 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", sans-serif;
+    color: #444444;
+    padding-top: 80px;
+    overflow-x: hidden;
+}
+
+
+.bg-light-gray {
+    background-color: #fbfbfb;
+}
+
+.text-dark-gray {
+    color: #424242;
+}
+
+.text-link {
+    color: #387ed1;
+}
+.text-link:hover {
+    color: #245899;
+    text-decoration: underline !important;
+}
+
+/* Navbar Drawer */
+.dropdown-drawer-panel {
+    top: 65px;
+    right: 15px;
+    width: 580px;
+    z-index: 1050;
+    border-color: #f1f1f1 !important;
+}
+
+.sub-links-list li a {
+    font-size: 0.8rem;
+    color: #666666;
+    text-decoration: none;
+}
+.sub-links-list li a:hover {
+    color: #387ed1;
+}
+
+/* Input Styles */
+.hero-signup-section {
+    padding: 60px 0;
+}
+.w-70 {
+    max-width: 70%;
+}
+
+.phone-input-group {
+    border-color: #cccccc !important;
+}
+.phone-input-group:focus-within {
+    border-color: #387ed1 !important;
+    box-shadow: 0 0 0 0.2rem rgba(56, 126, 209, 0.1);
+}
+.phone-input-group input:focus {
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.action-submit-btn {
+    background-color: #387ed1;
+    border-color: #387ed1;
+}
+.action-submit-btn:hover {
+    background-color: #245899;
+    border-color: #245899;
+}
+
+.tracking-wider {
+    letter-spacing: 6px;
+    font-weight: 600;
+}
+
+/* Congratulations Step Styling */
+.success-hero-card {
+    background-color: #fcfdfe;
+    border-color: #e2ecf5 !important;
+}
+
+.fw-mono {
+    font-family: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.live-promo-card {
+    border-color: #f1f1f1 !important;
+    background: linear-gradient(90deg, #ffffff 0%, #fbfcfe 100%);
+    transition: box-shadow 0.2s ease;
+}
+.live-promo-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03) !important;
+}
+
+.universe-app-card {
+    border-color: #eeeeee !important;
+    background-color: #ffffff;
+    transition: transform 0.2s ease;
+}
+.universe-app-card:hover {
+    transform: translateY(-2px);
+}
+
+/* Typography elements */
+.step-num {
+    width: 32px;
+    height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.account-card {
+    border-color: #eeeeee !important;
+}
+
+.faq-accordion-wrapper .accordion-button:not(.collapsed) {
+    color: #387ed1;
+    background-color: #ffffff;
+}
+
+.leading-relaxed { line-height: 1.75; }
+.small-text { font-size: 0.85rem; }
+.ultra-small { font-size: 0.72rem; }
+.text-ultra-small { font-size: 0.72rem; line-height: 1.7; color: #9c9c9c; }
+
+@media (max-width: 991px) {
+    .dropdown-drawer-panel {
+        position: relative !important;
+        top: 10px; right: 0; width: 100%; box-shadow: none !important;
+    }
+    .w-70 { max-width: 95%; }
+}

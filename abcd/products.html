@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Zerodha</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="products.css">
+    <link rel="stylesheet" href="global.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="https://zerodha.com/static/images/logo.svg" alt="Zerodha Logo" width="130">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-4">
+                    <li class="nav-item"><a class="nav-link text-muted fs-5" href="signup.html">Signup</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted fs-5" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-medium text-primary fs-5" href="#">Products</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted fs-5" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted fs-5" href="support.html">Support</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted fs-5" href="#"><i class="fa-solid fa-bars"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+
+    <!-- MAIN WRAPPER (Adds padding to prevent fixed navbar from overlapping content) -->
+    <div style="margin-top: 90px;">
+        
+        <!-- PAGE HERO HEADER -->
+        <header class="text-center text-dark-gray title-section border-bottom py-5">
+            <div class="container">
+                <h1 class="fw-medium display-6 mt-1">Zerodha Products</h1>
+                <p class="fs-4 text-muted mt-2">Sleek, modern, and intuitive trading platforms</p>
+                <p class="fs-5 text-muted mb-lg-6">Check out our <a href="https://zerodha.com/investments" class="text-link text-decoration-none">Investment offerings <i class="fa-solid fa-arrow-right-long fs-8"></i></a></p>
+            </div>
+        </header>
+
+        <!-- ALTERNATING PRODUCT SHOWCASE SECTIONS -->
+        <main class="bg-white py-5">
+            <div class="container">
+                
+                <!-- 1. KITE -->
+                <section class="row align-items-center product-row py-5">
+                    <div class="col-md-7 text-center mb-4 mb-md-0 position-relative image-wrapper">
+                        <img src="https://zerodha.com/static/images/products-kite.png" alt="Kite Mockup" class="img-fluid product-img">
+                    </div>
+                    <div class="col-md-5 ps-lg-5">
+                        <h1 class="fw-medium text-dark-gray mb-3">Kite</h1>
+                        <p class="text-muted leading-relaxed fs-4">Our ultra-fast flagship trading platform with streaming market data, advanced charts, an elegant UI, and more. Enjoy the Kite experience seamlessly on your Android and iOS devices.</p>
+                        <div class="d-flex gap-4 my-3 small">
+                            <a href="https://kite-demo.zerodha.com/dashboard" class="text-link text-decoration-none fw-medium fs-4">Try demo <i class="fa-solid fa-arrow-right-long fs-8"></i></a>
+                            <a href="https://zerodha.com/products/kite" class="text-link text-decoration-none fw-medium fs-4">Learn more <i class="fa-solid fa-arrow-right-long fs-8"></i></a>
+                        </div>
+                        <div class="d-flex gap-2 mt-4 badge-row">
+                            <a href="https://play.google.com/store/apps/details?id=com.zerodha.kite3"><img src="https://zerodha.com/static/images/google-play-badge.svg" alt="Google Play" height="60"></a>
+                            <a href="https://apps.apple.com/in/app/zerodha-kite-trade-invest/id1449453802"><img src="https://zerodha.com/static/images/appstore-badge.svg" alt="App Store" height="60"></a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 2. CONSOLE -->
+                <section class="row align-items-center product-row py-5 flex-md-row-reverse">
+                    <div class="col-md-7 text-center mb-4 mb-md-0 position-relative image-wrapper">
+                        <img src="https://zerodha.com/static/images/products-console.png" alt="Console Mockup" class="img-fluid product-img">
+                    </div>
+                    <div class="col-md-5 pe-lg-5">
+                        <h1 class="fw-medium text-dark-gray mb-3">Console</h1>
+                        <p class="text-muted leading-relaxed fs-4">The central dashboard for your Zerodha account. Gain insights into your trades and investments with in-depth reports and visualisations.</p>
+                        <div class="my-3 small">
+                            <a href="https://zerodha.com/products/console" class="text-link text-decoration-none fw-medium fs-4">Learn more <i class="fa-solid fa-arrow-right-long fs-8"></i></a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. COIN -->
+                <section class="row align-items-center product-row py-5">
+                    <div class="col-md-7 text-center mb-4 mb-md-0 position-relative image-wrapper">
+                        <img src="https://zerodha.com/static/images/products-coin.png" alt="Coin Mockup" class="img-fluid product-img">
+                    </div>
+                    <div class="col-md-5 ps-lg-5">
+                        <h1 class="fw-medium text-dark-gray mb-3">Coin</h1>
+                        <p class="text-muted leading-relaxed fs-4">Buy direct mutual funds online, commission-free, delivered directly to your Demat account. Enjoy the investment experience on your Android and iOS devices.</p>
+                        <div class="my-3 small">
+                            <a href="https://coin.zerodha.com/" class="text-link text-decoration-none fw-medium fs-4">Coin <i class="fa-solid fa-arrow-right-long fs-8"></i></a>
+                        </div>
+                        <div class="d-flex gap-2 mt-4 badge-row">
+                            <a href="https://play.google.com/store/apps/details?id=com.zerodha.kite3"><img src="https://zerodha.com/static/images/google-play-badge.svg" alt="Google Play" height="60"></a>
+                            <a href="https://apps.apple.com/in/app/coin-by-zerodha-mutual-funds/id1392892554"><img src="https://zerodha.com/static/images/appstore-badge.svg" alt="App Store" height="60"></a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 4. KITE CONNECT API -->
+                <section class="row align-items-center product-row py-5 flex-md-row-reverse">
+                    <div class="col-md-7 text-center mb-4 mb-md-0 position-relative image-wrapper">
+                        <img src="https://zerodha.com/static/images/kite-trade/landing.svg" alt="API Interface Mockup" class="img-fluid product-img">
+                    </div>
+                    <div class="col-md-5 pe-lg-5">
+                        <h1 class="fw-medium text-dark-gray mb-3">Kite Connect API</h1>
+                        <p class="text-muted leading-relaxed fs-4">Build powerful trading platforms and experiences with our super simple HTTP/JSON APIs. If you are a startup, build your investment app and showcase it to our clientbase.</p>
+                        <div class="my-3 small">
+                            <a href="https://zerodha.com/products/api/" class="text-link text-decoration-none fw-medium fs-4">Kite Connect <i class="fa-solid fa-arrow-right-long fs-8"></i></a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 5. VARSITY MOBILE -->
+                <section class="row align-items-center product-row py-5">
+                    <div class="col-md-7 text-center mb-4 mb-md-0 position-relative image-wrapper">
+                        <img src="https://zerodha.com/static/images/varsity-products.svg" alt="Varsity App Mockup" class="img-fluid product-img">
+                    </div>
+                    <div class="col-md-5 ps-lg-5">
+                        <h1 class="fw-medium text-dark-gray mb-3">Varsity mobile</h1>
+                        <p class="text-muted leading-relaxed fs-4">An easy to grasp, collection of stock market lessons with in-depth coverage and illustrations. Content is broken down into bite-size cards to help you learn on the go.</p>
+                        <div class="d-flex gap-2 mt-4 badge-row">
+                            <a href="https://play.google.com/store/apps/details?id=com.zerodha.varsity"><img src="https://zerodha.com/static/images/google-play-badge.svg" alt="Google Play" height="60"></a>
+                            <a href="https://apps.apple.com/in/app/coin-by-zerodha-mutual-funds/id1392892554"><img src="https://zerodha.com/static/images/appstore-badge.svg" alt="App Store" height="60"></a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- TECH STACK INFO BANNER -->
+        <!-- <section class="py-4 text-center bg-white border-top border-bottom"> -->
+            <div class="container">
+                <p class="text-muted mb-2  fs-2">Want to know more about our technology stack? Check out the <a href="https://zerodha.tech/" class="text-link text-decoration-none">Zerodha.tech</a> blog.</p>
+            </div>
+        
+
+        <!-- THE ZERODHA UNIVERSE (PARTNER GRID) -->
+        <section class="py-5 bg-white text-center">
+            <div class="container py-4">
+                <h1 class="fw-medium text-dark-gray">The Zerodha Universe</h1>
+                <p class="text-muted mb-5 fs-4">Extend your trading and investment experience even further with our partner platforms</p>
+                
+                <div class="row row-cols-1 row-cols-md-3 g-5 justify-content-center px-lg-5">
+                    <div class="col partner-card">
+                        <div class="partner-logo-box mb-3">
+                            <a href="https://zerodhafundhouse.com" target="_blank" rel="noopener noreferrer">
+                                <img src="https://zerodha.com/static/images/partners/zerodhafundhouse.png" alt="" style="width: 280px;">
+                            </a>
+                        </div>
+                        <p class="text-muted fs-6 px-6">Our asset management venture that is creating simple and transparent index funds to help you save for your goals.</p>
+                    </div>
+                    <div class="col partner-card">
+                        <div class="partner-logo-box mb-3 text-danger">
+                            <a href="https://sensibull.com/" target="_blank" rel="noopener noreferrer">
+                                <img src="https://zerodha.com/static/images/products/sensibull-logo.svg" alt="" style="width: 280px;">
+                            </a>
+                        </div>
+                        <p class="text-muted fs-6 px-3">Options trading platform that lets you create strategies, analyze positions, and examine data points like open interest, FII/DII, and more.</p>
+                    </div>
+                    <div class="col partner-card">
+                        <div class="partner-logo-box mb-3 text-warning">
+                            <a href="https://www.tijorifinance.com/dashboard/" target="_blank" rel="noopener noreferrer">
+                            <img src="https://zerodha.com/static/images/partners/tijori.svg" alt="" style="width: 280px;">
+                        </a>
+                        </div>
+                        
+                            <p class="text-muted fs-6 px-3">Investment research platform that offers detailed insights on stocks, sectors, supply chains, and more.</p>
+                    </div>
+                    <div class="col partner-card">
+                        <div class="partner-logo-box mb-3 text-primary">
+                            <a href="https://www.streak.tech/" target="_blank" rel="noopener noreferrer">
+                            <img src="https://zerodha.com/static/images/products/streak-logo.png" alt="" style="width: 280px;">
+                            </a>
+                        </div>
+                        <p class="text-muted fs-6 px-3">Systematic trading platform that allows you to create and backtest strategies without coding.</p>
+                    </div>
+                    <div class="col partner-card">
+                        <div class="partner-logo-box mb-3 text-info">
+                            <a href="https://smallcase.zerodha.com/" target="_blank" rel="noopener noreferrer">
+                            <img src="https://zerodha.com/static/images/products/smallcase-logo.png" alt="" style="width: 280px;">
+                            </a>
+                        </div>
+                        <p class="text-muted fs-6 px-3">Thematic investing platform that helps you invest in diversified baskets of stocks or ETFs.</p>
+                    </div>
+                    <div class="col partner-card">
+                        <div class="partner-logo-box mb-3 text-dark">
+                            <a href="https://joinditto.in/" target="_blank" rel="noopener noreferrer">
+                            <img src="https://zerodha.com/static/images/products/ditto-logo.png" alt="" style="width: 280px;">
+                            </a>
+                        </div>
+                        <p class="text-muted fs-6 px-3">Personalized advice on life and health insurance. No spam and no mis-selling.</p>
+                    </div>
+                </div>
+
+                <!-- Clean Link Button Conversion -->
+                <a class="btn btn-primary btn-lg signup-btn mt-5 px-5 py-3 fw-medium" href="signup.html">Sign up for free</a>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+<footer class="bg-light pt-5 pb-3 border-top text-muted small-text">
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-md-3">
+                    <img src="https://zerodha.com/static/images/logo.svg" alt="Zerodha Logo" width="210" class="mb-3">
+                    <p class="mb-3 fs-5">© 2010 - 2026, Zerodha Broking Ltd.<br>All rights reserved.</p>
+                    <div class="d-flex gap-3 fs-5 footer-socials mb-3">
+                        <a href="https://x.com/zerodha" class="text-secondary"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://www.facebook.com/zerodha.social" class="text-secondary"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/zerodhaonline/" class="text-secondary"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/zerodha" class="text-secondary"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                    <hr class="d-md-none">
+                </div>
+                <div class="col-md-3 col-6">
+                    <h3 class="text-dark fw-medium mb-3">Company</h3>
+                    <ul class="list-unstyled d-flex flex-column gap-2">
+                        <li><a href="about.html" class="text-decoration-none text-muted fs-5">About</a></li>
+                        <li><a href="products.html" class="text-decoration-none text-muted fs-5">Products</a></li>
+                        <li><a href="pricing.html" class="text-decoration-none text-muted fs-5">Pricing</a></li>
+                        <li><a href="https://zerodha.com/refer/" class="text-decoration-none text-muted fs-5">Referral program</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h3 class="text-dark fw-medium mb-3">Support</h3>
+                    <ul class="list-unstyled d-flex flex-column gap-2">
+                        <li><a href="https://zerodha.com/contact/" class="text-decoration-none text-muted fs-5">Contact us</a></li>
+                        <li><a href="support.html" class="text-decoration-none text-muted fs-5">Support portal</a></li>
+                        <li><a href="https://zerodha.com/z-connect/" class="text-decoration-none text-muted fs-5">Z-Connect blog</a></li>
+                        <li><a href="support.html" class="text-decoration-none text-muted fs-5">How to file a compliant</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h3 class="text-dark fw-medium mb-3">Account</h3>
+                    <ul class="list-unstyled d-flex flex-column gap-2">
+                        <li><a href="https://zerodha.com/open-account/" class="text-decoration-none text-muted fs-5">Open demat account</a></li>
+                        <li><a href="https://zerodha.com/open-account/minor/" class="text-decoration-none text-muted fs-5">Corporate account</a></li>
+                        <li><a href="https://zerodha.com/open-account/huf/" class="text-decoration-none text-muted fs-5">HUFs</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </div>
+
+    <!-- JS CDNs -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="products.js"></script>
+</body>
+</html>

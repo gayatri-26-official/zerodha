@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Portal - Zerodha</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Custom Layout CSS -->
+    <link rel="stylesheet" href="support.css">
+    <link rel="stylesheet" href="global.css">
+</head>
+<body>
+
+    <!-- FIXED TOP NAVBAR -->
+    <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom fixed-top py-3">
+    <div class="container position-relative">
+        <a class="navbar-brand" href="#">
+            <img src="https://zerodha.com/static/images/logo.svg" alt="Zerodha Logo" width="130">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto gap-4 align-items-lg-center">
+                <li class="nav-item"><a class="nav-link text-muted fs-5" href="signup.html">Signup</a></li>
+                <li class="nav-item"><a class="nav-link text-muted fs-5" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link text-muted fs-5" href="products.html">Products</a></li>
+                <li class="nav-item"><a class="nav-link text-muted fs-5" href="pricing.html">Pricing</a></li>
+                <li class="nav-item"><a class="nav-link text-muted fs-5" href="support.html">Support</a></li>
+                <!-- Hamburger Button -->
+                <li class="nav-item">
+                    <a class="nav-link text-muted cursor-pointer" id="hamburger-menu-toggle" href="#">
+                        <i class="fa-solid fa-bars"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- THE DROPDOWN DRAWER PANEL -->
+        <div class="dropdown-drawer-panel d-none shadow border rounded-1 bg-white position-absolute p-4">
+            <!-- Top Apps Grid Row -->
+            <div class="row text-center border-bottom pb-3 g-2">
+                <div class="col-3 app-icon-item">
+                    <a href="#" class="text-decoration-none text-dark small-text">
+                        <i class="fa-solid fa-square-poll-vertical text-danger fs-3 mb-1 d-block"></i>
+                        <span class="fw-medium d-block">Kite</span>
+                        <span class="text-muted d-block ultra-small">Trading platform</span>
+                    </a>
+                </div>
+                <div class="col-3 app-icon-item">
+                    <a href="#" class="text-decoration-none text-dark small-text">
+                        <i class="fa-solid fa-compass text-primary fs-3 mb-1 d-block"></i>
+                        <span class="fw-medium d-block">Console</span>
+                        <span class="text-muted d-block ultra-small">Backoffice</span>
+                    </a>
+                </div>
+                <div class="col-3 app-icon-item">
+                    <a href="#" class="text-decoration-none text-dark small-text">
+                        <i class="fa-solid fa-cubes text-secondary fs-3 mb-1 d-block"></i>
+                        <span class="fw-medium d-block">Kite Connect</span>
+                        <span class="text-muted d-block ultra-small">Trading APIs</span>
+                    </a>
+                </div>
+                <div class="col-3 app-icon-item">
+                    <a href="#" class="text-decoration-none text-dark small-text">
+                        <i class="fa-solid fa-coins text-warning fs-3 mb-1 d-block"></i>
+                        <span class="fw-medium d-block">Coin</span>
+                        <span class="text-muted d-block ultra-small">Mutual funds</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Bottom Sub-links Links Column Grid Row -->
+            <div class="row mt-3 g-3">
+                <div class="col-4 border-end">
+                    <h6 class="text-dark small-text fw-semibold mb-2">Utilities</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-1 sub-links-list">
+                        <li><a href="#">Calculators</a></li>
+                        <li><a href="#">Brokerage calculator</a></li>
+                        <li><a href="#">Margin calculator</a></li>
+                        <li><a href="#">SIP calculator</a></li>
+                    </ul>
+                </div>
+                <div class="col-4 border-end">
+                    <h6 class="text-dark small-text fw-semibold mb-2">Updates</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-1 sub-links-list">
+                        <li><a href="#">Z-Connect blog</a></li>
+                        <li><a href="#">Circulars / Bulletin</a></li>
+                        <li><a href="#">IPOs</a></li>
+                        <li><a href="#">Markets</a></li>
+                    </ul>
+                </div>
+                <div class="col-4">
+                    <h6 class="text-dark small-text fw-semibold mb-2">Education</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 sub-links-list">
+                        <li>
+                            <a href="#" class="d-flex align-items-center gap-2">
+                                <i class="fa-solid fa-shield-halved text-primary opacity-70"></i> Varsity
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="d-flex align-items-center gap-2">
+                                <i class="fa-solid fa-comments text-info opacity-70"></i> Trading Q&A
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</nav>
+
+    <!-- SEARCH PORTAL HERO HEADER -->
+<header class="search-hero py-5 border-bottom">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4 header-flex">
+            <h1 class="text-dark-gray fw-semibold m-0">Support Portal</h1>
+            <button class="btn btn-outline-primary btn-lg px-3 py-2 fw-medium login-ticket-btn" 
+               href="https://kite.zerodha.com/connect/login?api_key=supportportal&sess_id=Uvg159n7U8oiKZcXX1LZUlOaMRZbykqD" 
+               onclick="event.preventDefault(); alert('Redirecting to My Tickets portal...');">
+                My Tickets
+        </button>
+        </div>
+        <div class="position-relative search-input-wrapper">
+            <i class="fa-solid fa-magnifying-glass position-absolute top-50 translate-middle-y ms-3 text-muted"></i>
+            <input type="text" 
+                   class="form-control form-control-lg ps-5 shadow-sm rounded-1" 
+                   placeholder="Eg: How do I open my account, How do I activate F&O..."
+                   onkeypress="if(event.key === 'Enter') { event.preventDefault(); alert('Searching for: ' + this.value); }">
+        </div>
+    </div>
+</header>
+    <!-- MAIN TWO-COLUMN PORTAL LAYOUT -->
+    <main class="py-5 bg-white">
+        <div class="container">
+            <div class="row g-5">
+                
+                <!-- LEFT COLUMN: ACCORDION LIST WRAPPER -->
+                <div class="col-lg-8">
+                    <div class="d-flex flex-column gap-3">
+                        
+                        <!-- 1. Account Opening -->
+                        <div class="card border rounded-1 help-accordion-card">
+                            <div class="card-header bg-transparent border-0 py-3 d-flex justify-content-between align-items-center cursor-pointer">
+                                <span class="fw-medium text-dark-gray text-heading fs-3"><i class="fa-regular fa-circle-user text-muted me-2"></i> Account Opening</span>
+                                <i class="fa-solid fa-chevron-down text-muted chevron-icon"></i>
+                            </div>
+                            <div class="card-body pt-0 collapse-content d-none">
+                                <ul class="text-primary flex-column gap-2 ps-4 text-link-list">
+                                    <li><a href="#">Resident Individual</a></li>
+                                    <li><a href="#">Minor</a></li>
+                                    <li><a href="#">Non Resident Indian (NRI)</a></li>
+                                    <li><a href="#">Company, Partnership, HUF and LLP</a></li>
+                                    <li><a href="#">Glossary</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 2. Your Zerodha Account -->
+                        <div class="card border rounded-1 help-accordion-card">
+                            <div class="card-header bg-transparent border-0 py-3 d-flex justify-content-between align-items-center cursor-pointer">
+                                <span class="fw-medium text-dark-gray text-heading fs-3"><i class="fa-regular fa-user text-muted me-2"></i> Your Zerodha Account</span>
+                                <i class="fa-solid fa-chevron-down text-muted chevron-icon"></i>
+                            </div>
+                            <div class="card-body pt-0 collapse-content d-none">
+                                <ul class="text-primary flex-column gap-2 ps-4 text-link-list">
+                                    <li><a href="#">Your Profile</a></li>
+                                    <li><a href="#">Account modification</a></li>
+                                    <li><a href="#">Client Master Report (CMR) and Depository Participant (DP)</a></li>
+                                    <li><a href="#">Nomination</a></li>
+                                    <li><a href="#">Transfer and conversion of securities</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 3. Kite -->
+                        <div class="card border rounded-1 help-accordion-card">
+                            <div class="card-header bg-transparent border-0 py-3 d-flex justify-content-between align-items-center cursor-pointer">
+                                <span class="fw-medium text-dark-gray text-heading fs-3"><i class="fa-solid fa-globe text-muted me-2"></i> Kite</span>
+                                <i class="fa-solid fa-chevron-down text-muted chevron-icon"></i>
+                            </div>
+                            <div class="card-body pt-0 collapse-content d-none">
+                                <ul class="text-primary flex-column gap-2 ps-4 text-link-list">
+                                    <li><a href="#">IPO</a></li>
+                                    <li><a href="#">Trading FAQs</a></li>
+                                    <li><a href="#">Margin Trading Facility (MTF) and Margins</a></li>
+                                    <li><a href="#">Charts and orders</a></li>
+                                    <li><a href="#">Alerts and Nudges</a></li>
+                                    <li><a href="#">General</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 4. Funds -->
+                        <div class="card border rounded-1 help-accordion-card">
+                            <div class="card-header bg-transparent border-0 py-3 d-flex justify-content-between align-items-center cursor-pointer">
+                                <span class="fw-medium text-dark-gray text-heading fs-3"><i class="fa-solid fa-wallet text-muted me-2"></i> Funds</span>
+                                <i class="fa-solid fa-chevron-down text-muted chevron-icon"></i>
+                            </div>
+                            <div class="card-body pt-0 collapse-content d-none">
+                                <ul class="text-primary flex-column gap-2 ps-4 text-link-list">
+                                    <li><a href="#">Add money</a></li>
+                                    <li><a href="#">Withdraw money</a></li>
+                                    <li><a href="#">Add bank accounts</a></li>
+                                    <li><a href="#">eMandates</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 5. Console -->
+                        <div class="card border rounded-1 help-accordion-card">
+                            <div class="card-header bg-transparent border-0 py-3 d-flex justify-content-between align-items-center cursor-pointer">
+                                <span class="fw-medium text-dark-gray text-heading fs-3"><i class="fa-solid fa-chart-pie text-muted me-2"></i> Console</span>
+                                <i class="fa-solid fa-chevron-down text-muted chevron-icon"></i>
+                            </div>
+                            <div class="card-body pt-0 collapse-content d-none">
+                                <ul class="text-primary flex-column gap-2 ps-4 text-link-list">
+                                    <li><a href="#">Portfolio</a></li>
+                                    <li><a href="#">Corporate actions</a></li>
+                                    <li><a href="#">Funds statement</a></li>
+                                    <li><a href="#">Reports</a></li>
+                                    <li><a href="#">Profile</a></li>
+                                    <li><a href="#">Segments</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 6. Coin -->
+                        <div class="card border rounded-1 help-accordion-card">
+                            <div class="card-header bg-transparent border-0 py-3 d-flex justify-content-between align-items-center cursor-pointer">
+                                <span class="fw-medium text-dark-gray text-heading fs-3"><i class="fa-regular fa-clock text-muted me-2"></i> Coin</span>
+                                <i class="fa-solid fa-chevron-down text-muted chevron-icon"></i>
+                            </div>
+                            <div class="card-body pt-0 collapse-content d-none">
+                                <ul class=" text-primary gap-2 ps-4 text-link-list fs-4">
+                                    <li><a href="#">Mutual funds</a></li>
+                                    <li><a href="#">National Pension Scheme (NPS)</a></li>
+                                    <li><a href="#">Fixed Deposit (FD)</a></li>
+                                    <li><a href="#">Features on Coin</a></li>
+                                    <li><a href="#">Payments and Orders</a></li>
+                                    <li><a href="#">General</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN: FEATURED ALERTS & QUICK LINKS -->
+                <div class="col-lg-4">
+                    <!-- Featured Alert Highlight Sidebar -->
+                    <div class="p-3 border-start border-warning border-3 bg-light rounded-end-1 mb-4 alert-box">
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-3 fs-5">
+                            <li>• <a href="https://zerodha.com/marketintel/bulletin/451772/surveillance-measure-on-scrips-july-2026" class="text-link text-decoration-none">Current Takeovers and Delisting – July 2026</a></li>
+                            <li>• <a href="https://zerodha.com/marketintel/bulletin/249809/latest-intraday-leverages-mis-bo-co" class="text-link text-decoration-none">Latest Intraday leverages and Square-off timings</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Quick Navigation Links List -->
+                    <div class="border rounded-1 bg-white p-4">
+                        <h6 class="text-secondary fw-medium mb-3 pb-2 border-bottom text-uppercase fs-4" style="letter-spacing: 0.5px;">Quick Links</h6>
+                        <ol class="list-unstyled d-flex flex-column gap-3 ps-0 custom-ordered-list">
+                            <li> <a href="https://zerodha.com/open-account" class="text-link text-decoration-none ms-1 fs-5">1. Track account opening</a></li>
+                            <li> <a href="https://kite.zerodha.com/connect/login?sess_id=C7KFKU5t4C3dwJhjqXbbFyOF3kXJK3LZ&api_key=console" class="text-link text-decoration-none ms-1 fs-5">2. Track segment activation</a></li>
+                            <li> <a href="https://zerodha.com/marketintel/bulletin/249809/latest-intraday-leverages-mis-bo-co" class="text-link text-decoration-none ms-1 fs-5">3. Intraday margins</a></li>
+                            <li> <a href="https://kite.trade/docs/kite/" class="text-link text-decoration-none ms-1 fs-5">4. Kite user manual</a></li>
+                            <li> <a href="https://support.zerodha.com/category/your-zerodha-account/your-profile/ticket-creation/articles/how-do-i-create-a-ticket-at-zerodha" class="text-link text-decoration-none ms-1 fs-5">5. Learn how to create a ticket</a></li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER LINK ASSETS -->
+<footer class="bg-light pt-5 pb-3 border-top text-muted small-text">
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-md-3">
+                    <img src="https://zerodha.com/static/images/logo.svg" alt="Zerodha Logo" width="210" class="mb-3">
+                    <p class="mb-3 fs-5">© 2010 - 2026, Zerodha Broking Ltd.<br>All rights reserved.</p>
+                    <div class="d-flex gap-3 fs-5 footer-socials mb-3">
+                        <a href="https://x.com/zerodha" class="text-secondary"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://www.facebook.com/zerodha.social" class="text-secondary"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/zerodhaonline/" class="text-secondary"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/zerodha" class="text-secondary"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                    <hr class="d-md-none">
+                </div>
+                <div class="col-md-3 col-6">
+                    <h3 class="text-dark fw-medium mb-3">Company</h3>
+                    <ul class="list-unstyled d-flex flex-column gap-2">
+                        <li><a href="about.html" class="text-decoration-none text-muted fs-5">About</a></li>
+                        <li><a href="products.html" class="text-decoration-none text-muted fs-5">Products</a></li>
+                        <li><a href="pricing.html" class="text-decoration-none text-muted fs-5">Pricing</a></li>
+                        <li><a href="https://zerodha.com/refer/" class="text-decoration-none text-muted fs-5">Referral program</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h3 class="text-dark fw-medium mb-3">Support</h3>
+                    <ul class="list-unstyled d-flex flex-column gap-2">
+                        <li><a href="https://zerodha.com/contact/" class="text-decoration-none text-muted fs-5">Contact us</a></li>
+                        <li><a href="support.html" class="text-decoration-none text-muted fs-5">Support portal</a></li>
+                        <li><a href="https://zerodha.com/z-connect/" class="text-decoration-none text-muted fs-5">Z-Connect blog</a></li>
+                        <li><a href="support.html" class="text-decoration-none text-muted fs-5">How to file a compliant</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h3 class="text-dark fw-medium mb-3">Account</h3>
+                    <ul class="list-unstyled d-flex flex-column gap-2">
+                        <li><a href="https://zerodha.com/open-account/" class="text-decoration-none text-muted fs-5">Open demat account</a></li>
+                        <li><a href="https://zerodha.com/open-account/minor/" class="text-decoration-none text-muted fs-5">Corporate account</a></li>
+                        <li><a href="https://zerodha.com/open-account/huf/" class="text-decoration-none text-muted fs-5">HUFs</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- RUNTIME DEPENDENCY SCRIPTS -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="support.js"></script>
+    <script>
+  // Handle "My Tickets" Button Click
+  document.querySelector('.login-ticket-btn').onclick = function(e) {
+      e.preventDefault(); // Stops page from reloading
+      alert("Ticket system opened! Redirecting to login...");
+  };
+
+  // Handle Search Input Enter Key
+  document.querySelector('.search-input-wrapper input').onkeypress = function(e) {
+      if (e.key === 'Enter') {
+          e.preventDefault();
+          alert("Searching for: " + this.value);
+      }
+  };
+</script>
+</body>
+</html>
